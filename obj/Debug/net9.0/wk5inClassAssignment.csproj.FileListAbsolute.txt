@@ -1,0 +1,14 @@
+C:\Users\revkr\Documents\Projects\wk5inClassAssignment\bin\Debug\net9.0\wk5inClassAssignment.exe
+C:\Users\revkr\Documents\Projects\wk5inClassAssignment\bin\Debug\net9.0\wk5inClassAssignment.deps.json
+C:\Users\revkr\Documents\Projects\wk5inClassAssignment\bin\Debug\net9.0\wk5inClassAssignment.runtimeconfig.json
+C:\Users\revkr\Documents\Projects\wk5inClassAssignment\bin\Debug\net9.0\wk5inClassAssignment.dll
+C:\Users\revkr\Documents\Projects\wk5inClassAssignment\bin\Debug\net9.0\wk5inClassAssignment.pdb
+C:\Users\revkr\Documents\Projects\wk5inClassAssignment\obj\Debug\net9.0\wk5inClassAssignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\revkr\Documents\Projects\wk5inClassAssignment\obj\Debug\net9.0\wk5inClassAssignment.AssemblyInfoInputs.cache
+C:\Users\revkr\Documents\Projects\wk5inClassAssignment\obj\Debug\net9.0\wk5inClassAssignment.AssemblyInfo.cs
+C:\Users\revkr\Documents\Projects\wk5inClassAssignment\obj\Debug\net9.0\wk5inClassAssignment.csproj.CoreCompileInputs.cache
+C:\Users\revkr\Documents\Projects\wk5inClassAssignment\obj\Debug\net9.0\wk5inClassAssignment.dll
+C:\Users\revkr\Documents\Projects\wk5inClassAssignment\obj\Debug\net9.0\refint\wk5inClassAssignment.dll
+C:\Users\revkr\Documents\Projects\wk5inClassAssignment\obj\Debug\net9.0\wk5inClassAssignment.pdb
+C:\Users\revkr\Documents\Projects\wk5inClassAssignment\obj\Debug\net9.0\wk5inClassAssignment.genruntimeconfig.cache
+C:\Users\revkr\Documents\Projects\wk5inClassAssignment\obj\Debug\net9.0\ref\wk5inClassAssignment.dll
